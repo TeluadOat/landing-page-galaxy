@@ -1,0 +1,228 @@
+@import "./hero.css";
+
+
+/* Base color tokens */
+:root {
+    --samsung-primary: #1428a0;
+    /* Primary Blue */
+    --samsung-accent: #00adef;
+    /* Accent Cyan  */
+    --samsung-bright: #1e90ff;
+    /* Bright Blue  */
+    --samsung-navy: #0d1321;
+    /* Dark Navy    */
+    --samsung-light: #f5f7fa;
+    /* Light Grey   */
+    --samsung-charcoal: #2c2c2c;
+    /* Charcoal     */
+    --samsung-white: #ffffff;
+    /* White        */
+    --samsung-black: #000000;
+    /*Black*/
+
+    /* Semantic tokens (use these in components) */
+    --bg: var(--samsung-light);
+    --surface: var(--samsung-white);
+    --text: #0b0f19;
+    /* near-black for light mode */
+    --text-muted: #4a4f57;
+
+    --brand: var(--samsung-primary);
+    --brand-contrast: var(--samsung-white);
+    --accent: var(--samsung-accent);
+
+    --border: #e6e9ee;
+    --shadow: 0 10px 24px rgba(13, 19, 33, 0.12);
+
+    /* Ready-made gradients */
+    --gradient-hero: linear-gradient(135deg, #0d1321 0%, #1428a0 0%, #1e90ff 100%);
+    --gradient-cta: linear-gradient(90deg, #1428a0, #00adef);
+}
+
+/* Dark mode overrides
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: var(--samsung-navy);
+        --surface: #141922;
+        --text: var(--samsung-white);
+        --text-muted: #c4cad6;
+
+        --border: rgba(255, 255, 255, 0.12);
+        --shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+} */
+
+*,
+::before,
+::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    background: var(--bg);
+}
+
+section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+/* Problem Scene*/
+.section-problem {
+    background: var(--samsung-light);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4em;
+    align-items: center;
+}
+
+
+
+.section-problem img {
+    width: 40em;
+    max-width: 100%;
+}
+
+.section-problem .text {
+    /* flex: 1; */
+    font-size: 2.5rem;
+}
+
+/* Solution */
+.section-solution {
+    font-size: 2.5rem;
+    background: var(--samsung-primary);
+    color: var(--samsung-white);
+}
+
+.section-solution .phone-placeholder {
+    width: 20em;
+    height: 25em;
+}
+
+.section-solution .phone-placeholder img {
+    height: 100%;
+    width: 105%;
+    object-fit: cover;
+}
+
+.section-solution-sty {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid red; */
+    margin-top: 2em;
+}
+
+/* @media (max-width: 768px) {
+        
+} */
+
+.section-solution-sty>img:first-of-type {
+    height: 15em;
+    max-width: 100%;
+}
+
+
+/* Section 4: Features */
+.section-features {
+    font-size: 2.5em;
+    background: var(--samsung-white);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.feature-card {
+    background: var(--samsung-light);
+    padding: 1rem;
+    border-radius: 10px;
+    width: 250px;
+}
+
+.image-placeholder {
+    background: rgba(0, 0, 0, 0.05);
+    height: 150px;
+    border-radius: 8px;
+}
+
+/* Section 5: Testimonials */
+.section-testimonials {
+    font-size: 1.5rem;
+    background: var(--samsung-charcoal);
+    color: var(--samsung-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+}
+
+.carousel {
+    width: 50%;
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel-track {
+    display: flex;
+    width: max-content;
+    gap: 1rem;
+    animation: scroll 25s linear infinite;
+}
+
+.carousel-track:hover {
+    animation-play-state: paused;
+}
+
+.testimonial {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Section 6: CTA */
+.section-cta {
+    background: var(--samsung-bright);
+    color: var(--samsung-white);
+}
+
+.btn-primary {
+    background: var(--samsung-primary);
+    color: var(--samsung-white);
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: var(--samsung-accent);
+}

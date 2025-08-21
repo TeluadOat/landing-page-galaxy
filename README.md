@@ -1,46 +1,25 @@
-# Astro Starter Kit: Basics
+# Samsung Galaxy Landing Page
 
-```sh
-npm create astro@latest -- --template basics
-```
+## Description
+A learning project to practice Astro basics by building a landing page for the Samsung Galaxy.  
+I focused on creating reusable components, integrating CSS and JavaScript, and organizing the project structure effectively.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Tech Stack
+- **Astro** – Component-based static site builder
+- **HTML & CSS** – Layout and styling
+- **JavaScript** – Interactive features
 
-## 🚀 Project Structure
+## Features
+- Responsive navigation menu
+- Hero section with images and text
+- Feature highlights section
+- Footer with contact links
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Project Structure
+src/
+├── assets/ # Images, fonts, icons
+├── components/ # Reusable Astro components
+├── layouts/ # Page layouts
+├── pages/ # Individual pages
+├── scripts/ # JavaScript files
+└── styles/ # CSS files

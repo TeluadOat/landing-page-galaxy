@@ -1,0 +1,86 @@
+ .section-hero {
+     font-size: 3em;
+     height: 100vh;
+     color: var(--samsung-white);
+     background: var(--samsung-navy) url("../assets/hero-galaxy-stars.png");
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     display: flex;
+     gap: 1em;
+     flex-direction: column;
+     align-items: center;
+     justify-content: space-around;
+ }
+
+ .section-hero h1 {
+     opacity: 0;
+     animation-name: easeIn;
+     animation-duration: 2s;
+     animation-timing-function: ease-in;
+     animation-iteration-count: 1;
+     animation-direction: normal;
+     animation-fill-mode: forwards;
+     animation-play-state: running;
+     animation-delay: 0.5s;
+ }
+
+ @keyframes easeIn {
+     from {
+         opacity: 0;
+     }
+
+     to {
+         opacity: 1;
+     }
+ }
+
+ .scroll-arrow {
+     transform: translateY(5px);
+     margin-top: auto;
+     animation-name: bounce;
+     animation-duration: 0.5s;
+     animation-iteration-count: infinite;
+
+ }
+
+ .scroll-arrow svg {
+     width: 1em;
+     height: 1em;
+ }
+
+ .scroll-arrow-hidden {
+     display: none;
+ }
+
+ @keyframes bounce {
+
+     0%,
+     100% {
+         transform: translateY(0);
+     }
+
+     50% {
+         transform: translateY(5px);
+     }
+ }
+
+ .phone-placeholder {
+     width: 500px;
+     height: 500px;
+     margin: 1.5rem 0;
+     border-radius: 20px;
+     position: relative;
+     max-width: 100%;
+ }
+
+ .phone-placeholder img {
+     position: absolute;
+     left: 50%;
+     transform: translateX(-50%);
+     top: 0;
+     width: 100%;
+     height: 100%;
+     object-fit: contain;
+     /* border: 2px solid red; */
+ }
