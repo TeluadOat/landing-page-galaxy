@@ -10,10 +10,11 @@
      gap: 1em;
      flex-direction: column;
      align-items: center;
-     justify-content: space-around;
+     justify-content: center;
  }
 
  .section-hero h1 {
+     position: relative;
      opacity: 0;
      animation-name: easeIn;
      animation-duration: 2s;
@@ -36,12 +37,13 @@
  }
 
  .scroll-arrow {
+     position: absolute;
      transform: translateY(5px);
-     margin-top: auto;
+     /* margin-top: auto; */
      animation-name: bounce;
-     animation-duration: 0.5s;
+     animation-duration: 0.8s;
      animation-iteration-count: infinite;
-
+     bottom: 1%;
  }
 
  .scroll-arrow svg {

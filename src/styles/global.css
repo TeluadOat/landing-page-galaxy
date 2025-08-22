@@ -1,4 +1,5 @@
 @import "./hero.css";
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Raleway:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
 
 
 /* Base color tokens */
@@ -62,7 +63,7 @@
 
 html {
     font-size: 10px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Raleway, sans-serif;
 }
 
 html,
@@ -104,17 +105,19 @@ section {
     font-size: 2.5rem;
     background: var(--samsung-primary);
     color: var(--samsung-white);
+    width: 100%;
 }
 
 .section-solution .phone-placeholder {
-    width: 20em;
-    height: 25em;
+    /* border: 2px solid red; */
+    width: 400px;
+    height: 400px;
 }
 
 .section-solution .phone-placeholder img {
-    height: 100%;
-    width: 105%;
+    max-width: 100%;
     object-fit: cover;
+    position: relative;
 }
 
 .section-solution-sty {
@@ -123,17 +126,28 @@ section {
     gap: 1em;
     justify-content: center;
     align-items: center;
-    /* border: 2px solid red; */
     margin-top: 2em;
+    width: 100%;
 }
 
-/* @media (max-width: 768px) {
-        
-} */
-
 .section-solution-sty>img:first-of-type {
-    height: 15em;
-    max-width: 100%;
+    width: 350px;
+}
+
+@media (max-width: 768px) {
+
+    html {
+        font-size: 8px;
+    }
+
+    .section-solution-sty>img:first-of-type {
+        width: 250px;
+    }
+
+    .section-solution .phone-placeholder {
+        width: 350px;
+
+    }
 }
 
 
@@ -152,6 +166,10 @@ section {
     padding: 1rem;
     border-radius: 10px;
     width: 250px;
+}
+
+.feature-card h3 {
+    font-family: saira, sasns-serif;
 }
 
 .image-placeholder {
@@ -173,6 +191,7 @@ section {
 }
 
 .carousel {
+    font-family: saira, sans-serif;
     width: 50%;
     overflow: hidden;
     position: relative;
@@ -207,8 +226,16 @@ section {
     }
 }
 
+@media (max-width: 768px) {
+    .carousel {
+        font-size: 0.8em;
+        width: 100%;
+    }
+}
+
 /* Section 6: CTA */
 .section-cta {
+    font-size: 2em;
     background: var(--samsung-bright);
     color: var(--samsung-white);
 }
@@ -216,11 +243,12 @@ section {
 .btn-primary {
     background: var(--samsung-primary);
     color: var(--samsung-white);
-    padding: 0.75rem 2rem;
+    padding: 1rem 2.5rem;
     border: none;
     border-radius: 50px;
-    font-size: 1.2rem;
+    font-size: 2.5rem;
     cursor: pointer;
+    margin-top: 1em;
 }
 
 .btn-primary:hover {
