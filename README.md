@@ -23,3 +23,11 @@ src/
 ├── pages/ # Individual pages
 ├── scripts/ # JavaScript files
 └── styles/ # CSS files
+
+
+## Things I Learned About Git (Amend, Rebase, Push)
+
+### 1) Amending the last commit
+Use this when you forgot a file or want to tweak the message:
+```bash
+git commit --amend
